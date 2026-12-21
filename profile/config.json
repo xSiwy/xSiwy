@@ -1,0 +1,102 @@
+{
+  "username": "xSiwy",
+  "name": "HYPEN",
+  "role": "Ays yo Dnot Care me · Abydos High School",
+  "location": "Japanese",
+  "about": [
+    {
+      "message": "building animated SVG GitHub profile cards for xSiwy",
+      "date": "2026-12-21"
+    },
+    {
+      "message": "shipped ForbiddenItlwm-AC8260 AirDrop & Wi-Fi on macOS 26 Tahoe",
+      "date": "2026-12-17"
+    },
+    {
+      "message": "open-sourced Intel AC 8260 & Bluetooth 4.2 kext work",
+      "date": "2026-12-09"
+    },
+    {
+      "message": "joined GitHub as xSiwy (Hypen)",
+      "date": "2023-12-17"
+    }
+  ],
+  "stack": [
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "macOS", "slug": "macos" },
+    { "name": "Apple", "slug": "apple" },
+    { "name": "Xcode", "slug": "xcode" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "Tailwind CSS", "slug": "tailwindcss" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub Actions", "slug": "githubactions" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "Vite", "slug": "vite" }
+  ],
+  "projects": [
+    {
+      "name": "ForbiddenItlwm-AC8260",
+      "url": "https://github.com/xSiwy/ForbiddenItlwm-AC8260",
+      "description": "Bidirectional AirDrop (AWDL) & Wi-Fi for Intel AC 8260 + BT 4.2 on macOS 26 Tahoe.",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "tags": ["hackintosh", "macos-tahoe", "opencore"]
+    },
+    {
+      "name": "xSiwy",
+      "url": "https://github.com/xSiwy/xSiwy",
+      "description": "Animated SVG GitHub profile README built from contribution-graph squares.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["svg", "animation", "github-actions"]
+    },
+    {
+      "name": "Tenor GIFs",
+      "url": "https://tenor.com/vi/users/hypen_dz",
+      "description": "Custom GIF collection and animated edits published as @hypen_dz on Tenor.",
+      "language": "Media",
+      "languageColor": "#E1141A",
+      "tags": ["tenor", "gifs", "creative"]
+    },
+    {
+      "name": "Pixiv Gallery",
+      "url": "https://www.pixiv.net/en/users/110071432",
+      "description": "Artwork archive, visual edits, and illustration bookmarks on Pixiv.",
+      "language": "Art",
+      "languageColor": "#0096FA",
+      "tags": ["pixiv", "artwork", "visuals"]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "handle": "@xSiwy",
+      "url": "https://github.com/xSiwy",
+      "slug": "github"
+    },
+    {
+      "name": "YouTube",
+      "handle": "@Hypen2108",
+      "url": "https://www.youtube.com/@Hypen2108",
+      "slug": "youtube"
+    },
+    {
+      "name": "Facebook",
+      "handle": "Hypen",
+      "url": "https://www.facebook.com/profile.php?id=100078258443853",
+      "slug": "facebook"
+    },
+    {
+      "name": "Pixiv",
+      "handle": "110071432",
+      "url": "https://www.pixiv.net/en/users/110071432",
+      "slug": "pixiv"
+    }
+  ]
+}
